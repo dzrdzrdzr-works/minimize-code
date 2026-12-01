@@ -1,0 +1,4 @@
+interface:
+  display_name: "Minimize Code"
+  short_description: "Minimize total implementation code while preserving behavior"
+  default_prompt: "Use $minimize-code to reduce the total code needed for this task, rewrite unnecessary structure, and verify the result."
