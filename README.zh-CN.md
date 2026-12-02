@@ -18,13 +18,13 @@
 [`skills` CLI](https://github.com/vercel-labs/skills) 需要 **Node.js 22.20+**。在目标项目目录中执行：
 
 ```bash
-npx skills add dzrdzrdzr/minimize-code --skill minimize-code -a codex
+npx skills add dzrdzrdzr-works/minimize-code --skill minimize-code -a codex
 ```
 
 加上 `-g`，即可在当前用户的不同项目中使用：
 
 ```bash
-npx skills add dzrdzrdzr/minimize-code --skill minimize-code -a codex -g
+npx skills add dzrdzrdzr-works/minimize-code --skill minimize-code -a codex -g
 ```
 
 | 范围 | 技能位置 |

@@ -18,13 +18,13 @@ It can rewrite structure, remove unnecessary layers, consolidate state, and simp
 The [`skills` CLI](https://github.com/vercel-labs/skills) requires **Node.js 22.20+**. Run this from your target project:
 
 ```bash
-npx skills add dzrdzrdzr/minimize-code --skill minimize-code -a codex
+npx skills add dzrdzrdzr-works/minimize-code --skill minimize-code -a codex
 ```
 
 Add `-g` to make the skill available across projects:
 
 ```bash
-npx skills add dzrdzrdzr/minimize-code --skill minimize-code -a codex -g
+npx skills add dzrdzrdzr-works/minimize-code --skill minimize-code -a codex -g
 ```
 
 | Scope | Skill location |
